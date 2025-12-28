@@ -11,7 +11,7 @@ public class NowhereMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		LOGGER.info("Nowhere mod initializing...");
+		LOGGER.info("Nowhere mod initializing... brace yourself. Meow.");
 		ModEventHandler.register();
 		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> {
 			ModCommands.register(dispatcher);

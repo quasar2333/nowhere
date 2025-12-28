@@ -20,10 +20,10 @@ public class ModCommands {
             player.removeCommandTag("nowhere.entered_overworld");
             player.removeCommandTag("nowhere.entered_end");
             player.removeCommandTag("nowhere.started");
-            source.sendFeedback(() -> Text.literal("Nowhere tags reset. You can now re-trigger the events."), false);
+            source.sendFeedback(() -> Text.literal("Nowhere tags reset. Glitch away. Meow."), false);
             return 1;
         } else {
-            source.sendError(Text.literal("This command must be executed by a player."));
+            source.sendError(Text.literal("You're not a player. Go away."));
             return 0;
         }
     }
